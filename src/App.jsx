@@ -1,5 +1,15 @@
+
+import Cart from "./page/Cart";
+import Home from "./page/Home";
+import Login from "./page/Login";
+import Product from "./page/Product";
+import ProductList from "./page/ProductList";
+import Register from "./page/Register";
+
 const App = () => {
-  return <div>Hello world!</div>;
+  return <Home/>;
+
+
 };
 
 export default App;
